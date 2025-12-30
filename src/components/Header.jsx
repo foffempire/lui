@@ -210,7 +210,7 @@ const Header = () => {
 
           {/* Mobile menu button */}
           <button
-            className="lg:hidden text-gray-800 focus:outline-none"
+            className="lg:hidden text-gray-800 focus:outline-none cursor-pointer"
             onClick={toggleMenu}
           >
             {isMenuOpen ? <FiX size={24} /> : <FiMenu size={24} />}
